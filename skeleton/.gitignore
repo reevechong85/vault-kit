@@ -1,0 +1,17 @@
+# 个人区：永远不进 git（私密）
+300_Personal/
+
+# 系统 / 临时
+.DS_Store
+.obsidian/workspace*
+.obsidian/cache
+*.tmp
+
+# 大文件（建议靠本地 / 网盘，不进 git）
+*.sqlite
+
+# 如果你也想让图片不进 git（靠 iCloud / 网盘同步），取消下面注释：
+# *.png
+# *.jpg
+# *.jpeg
+# *.gif
