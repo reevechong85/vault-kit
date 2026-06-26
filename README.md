@@ -11,7 +11,7 @@ Vault-Kit 是一个**模板**。装好之后你会有一个 Obsidian vault（其
 
 - 📁 **一套架构** —— 公司 / 个人 / 知识 / 项目 / 运营… 分门别类，AI 知道东西该放哪
 - 🤖 **4 个能用的 AI skill**：
-  - `daily-tracker` —— 每日目标 / 任务 / 问题追踪（早上 `/day-start` 规划、晚上 `/day-end` 复盘）
+  - `daily-tracker` —— 每日目标 / 任务 / 问题追踪（早上 `/day-start` 规划、晚上 `/day-end` 复盘；`/day-start` 还会在周一/月初**提醒你该跑周报/月报了**）
   - `wiki-ingest` —— 把文章 / 笔记 / 链接「嚼一遍」存成知识页
   - `weekly-review` / `monthly-review` —— 读你的日记 → 自动出周报 / 月报
 - 🔧 **安装器** —— 一条命令建好整个架构

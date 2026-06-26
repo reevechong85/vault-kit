@@ -59,7 +59,7 @@ if [ -d "$SEED" ]; then
     dest="$TARGET/300_Personal/_tracker/$(basename "$f")"
     [ -e "$dest" ] || cp "$f" "$dest"
   done
-  echo "✅ 个人追踪层已初始化（GOALS / TASKS / PROBLEMS / 想法池 / AI-CONTEXT）"
+  echo "✅ 个人追踪层已初始化（GOALS / 进度日志 / TASKS / PROBLEMS / 5 想法档 / 决策日志 / AI-CONTEXT）"
 fi
 
 # --- 4. skill 加载 ---

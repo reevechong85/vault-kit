@@ -10,23 +10,23 @@ description: 每日目标 / 任务 / 问题追踪层。当你执行 /day-start�
 ## 路径常数
 
 ```
-TRACKER  = 300_Personal/_tracker/        （GOALS.md / TASKS.md / PROBLEMS.md / 想法池.md / AI-CONTEXT.md）
-CALENDAR = 300_Personal/Calendar/        （daily note 在根目录，归档进 <YYYY>/<M>. <Month>/W## - DD to DD/）
+TRACKER  = 300_Personal/_tracker/        （GOALS.md / GOALS-进度日志.md / TASKS.md / PROBLEMS.md / 5 个想法档 / 决策日志.md / AI-CONTEXT.md）
+CALENDAR = 300_Personal/Calendar/        （daily note 在根目录，归档进 <YYYY>/<M>. <Month>/W## DD to DD/）
 TEMPLATE = 500_Resources/Templates/personal/Calendar Template.md
 日记命名  = DD-MM-YYYY.md
 ```
 
 ## /day-start 速查（细节见 AI-CONTEXT §2）
 
-1. 补收割昨天（若复盘空）→ 2. 归档根目录旧日记进周 folder → 3. 读三文件 → 4. 输出「今日建议」：主线 3 件 + 提醒（顺延任务 / 等回应 / 目标警示）→ 5. 用户确认后用 TEMPLATE 生成今天的 note → 6. 一行回报
+1. 补收割昨天（若复盘空）→ 2. 归档根目录旧日记进周 folder → 3. 读三文件 → 4. 输出「今日建议」：主线 3 件 + 提醒（顺延任务 / 等回应 / 目标警示）+ 📅 周报/月报到期提醒（周一~周三查上周 `W## 周报总结与分析.md`、每月 1~5 号查上月 `M# 个人月度 Review.md`，缺了提醒一句、不自动跑）→ 5. 用户确认后用 TEMPLATE 生成今天的 note → 6. 一行回报
 
 ## /day-end 速查（细节见 AI-CONTEXT §2）
 
-1. 读今天整篇 note（收割范围 = 全文，想法常在意识流不在 Capture）→ 2. 复盘问题一次列完 → 3. 复盘区 append（不覆盖手写）→ 4. 同步三文件 → 5. 一行回报
+1. 读今天整篇 note（收割范围 = 全文，想法常在意识流不在 Capture）→ 2. 复盘问题一次列完 → 3. 复盘区 append（不覆盖手写）→ 4. 同步追踪文件（TASKS/PROBLEMS/想法档/GOALS/决策日志，细节见 AI-CONTEXT）→ 5. 一行回报
 
 ## 随口说速查
 
-「记一下/加任务」→ TASKS ·「解决了」→ PROBLEMS 关卡或 TASKS 归档 ·「改目标」→ GOALS ·「有个想法」→ 想法池。写完回一行确认。
+「记一下/加任务」→ TASKS ·「解决了」→ PROBLEMS 关卡或 TASKS 归档 ·「改目标」→ GOALS ·「有个想法」→ 5 想法档之一 ·「我矛盾 / 刚做了决定」→ [[决策日志]]。写完回一行确认。
 
 ## 红线（完整版见 AI-CONTEXT §4）
 
