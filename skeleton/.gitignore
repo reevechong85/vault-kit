@@ -1,6 +1,14 @@
 # 个人区：永远不进 git（私密）
 300_Personal/
 
+# 密钥：真实值永远不进 git（.env.example 是无密钥的清单，可以进）
+.env
+.env.*
+!.env.example
+**/credentials.json
+**/*.key
+**/*.pem
+
 # 系统 / 临时
 .DS_Store
 .obsidian/workspace*

@@ -15,6 +15,7 @@
 | `wiki-ingest` | 把材料（文章 / 笔记 / 链接）嚼一遍存成知识页 |
 | `weekly-review` | 读一周日记 → 个人周报（数据 / 收获 / pattern / 下周建议）|
 | `monthly-review` | 读一月日记 → 个人月报（跨周 pattern + 项目盘点）|
+| `new-project` | 一键新建标准项目（8 层骨架 + 填好起点），打 `/new-project <名字>` 或说「开个新项目」触发 |
 
 ---
 
@@ -25,7 +26,7 @@
 | `/day-start` | 早上：规划今日主线 + 生成 daily note |
 | `/day-end` | 晚上：陪复盘 + 同步目标/任务/问题 |
 | `/weekly-review` · `/monthly-review` | 周报 / 月报 |
-| `/new-project <名字>` | 一键新建标准项目（8 层骨架）|
+| `/new-project <名字>` | 一键新建标准项目（skill 版，见上表）|
 | `/migrate-my-files <文件夹>` | 把现有文件分类搬进架构 |
 | `/sync-index` | 刷新这份 AI-INDEX |
 

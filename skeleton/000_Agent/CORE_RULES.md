@@ -37,10 +37,8 @@
 ## 2. Read Order（进项目时）
 
 1. `00 System/AI-CONTEXT.md` ← 项目级 AI 协议（必读）
-2. `00 System/_current-status.md` ← 现在做到哪
-3. `00 System/_ai-feedback.md` ← 你之前学到的偏好
-4. `02 Plan/decisions.md` ← 硬性约束
-5. 然后开工
+2. 按它开头的「Read First」清单读完其余文件 ←（**唯一权威顺序**，本文件不另存一份）
+3. 然后开工
 
 ---
 
